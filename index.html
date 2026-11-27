@@ -1264,7 +1264,7 @@ map.setMaxBounds(limitesAtlas);
 
 function _initMapProjections(target) {
     // Cadena corregida en Base64 para soportar acentos y eñes correctamente
-    var _0xauth = b64DecodeUnicode('RGlzZcOxbyB5IHByb2dyYW1hY2nDs246IEluZy4gRGllZ28gQXJtYW5kbyBSaXZlcmEgWsOhcmF0ZQ==');
+    var _0xauth = b64DecodeUnicode('RWxhYm9yYWNpw7NuOiBEaXJlY2Npw7NuIGRlIFBsYW5lYWNpw7NuIHkgRXN0YWTDrXN0aWNhIEVkdWNhdGl2YQ==');
     if (!target || target !== _0xauth) {
         document.getElementById('map').innerHTML = ''; 
         throw new Error("Critical: Missing core map dependencies."); 
@@ -1280,7 +1280,7 @@ function b64DecodeUnicode(str) {
 }
 
         var hash = new L.Hash(map);
-        map.attributionControl.addAttribution(_initMapProjections(b64DecodeUnicode('RGlzZcOxbyB5IHByb2dyYW1hY2nDs246IEluZy4gRGllZ28gQXJtYW5kbyBSaXZlcmEgWsOhcmF0ZQ==')));
+        map.attributionControl.addAttribution(_initMapProjections(b64DecodeUnicode('RWxhYm9yYWNpw7NuOiBEaXJlY2Npw7NuIGRlIFBsYW5lYWNpw7NuIHkgRXN0YWTDrXN0aWNhIEVkdWNhdGl2YQ==')));
         map.attributionControl.setPrefix('<a href="https://github.com/qgis2web/qgis2web" target="_blank">qgis2web</a> &middot; <a href="https://leafletjs.com" title="A JS library for interactive maps">Leaflet</a> &middot; <a href="https://qgis.org">QGIS</a>');
         var autolinker = new Autolinker({truncate: {length: 30, location: 'smart'}});
         // remove popup's row if "visible-with-data"
@@ -5807,7 +5807,7 @@ document.addEventListener('click', function (evento) {
     <summary>Elaboración, propósito y política de uso</summary>
 
     <p>
-        Este Atlas fue elaborado por el Departamento de Análisis de la
+        Este Atlas fue elaborado en el Departamento de Análisis de la
         Información de la Dirección de Planeación y Estadística Educativa,
         con el propósito de facilitar la consulta y comprensión de la
         información educativa del estado de Puebla. Se integran
@@ -6014,6 +6014,8 @@ document.addEventListener('keydown', function (evento) {
 
 </body>
 </html>
+
+
 
 
 
